@@ -1,58 +1,35 @@
-/* .add_card{
-    box-shadow: 10px 10px 7px white;
+/* h3{
+    margin: auto;
+    background-color: yellow;
+    width: 20%;
+    color:#333;
+    border-radius: 20px 7px;
+    text-align: center;
+    box-shadow: 10px 15px 12px black;
+    
+
+}
+.cards:hover{
+    background-color: #333;
+    color: white;
+
 }
 
+.cards{
+    transition: all 0.5 ;
 
-body{
-    height: 2000px;
-    box-sizing: border-box;
+
 }
 
-h6{
-    transition: all 0.5s ;
-}
-h6:hover{
-    transform: scale(1.2, -1.1);
-    cursor: pointer;
-}
-.my_task{
-    box-shadow: 10px 10px 21px rgb(196, 185, 185);
-}
-
-
-  
-.my_icon{
-    cursor: pointer;
-   color: red;
-   font-size: 20px;
-  
-}
-
-#icon_title{
-    height: 20px;
-
-    width: 20px;
-    background-color: white;
-    border-radius: 50%;
-margin-left: 20px;
-padding-top: 1px;
-color:red;
-cursor: pointer;
-transition: all 0.5s;
-}
-
-#icon_title:hover{
-    transform: rotate(360deg);
-} */
-
-.card_task2{
-    background-color: #3332;
-}
 .none{
     display: none;
+} */
+
+
+table , th ,td{
+    border: solid 2px #333 ;
+    border-radius: 25px;
 }
-
-.icon_input{
-
-    color: red;
+input{
+    background-color: #333;
 }

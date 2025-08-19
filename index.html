@@ -9,89 +9,94 @@
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/mean.css">
 </head>
-<body class="bg-black">
-<!-- <h6 class="display-5 fw-bold text-center text-white">YOUR TASK</h6>
-  <div class="container col-md-6 my_task">
+
+<body> 
+
+<!-- <div class="cards card card-body ">
+    <div class="container col-md-6 mt-5 shadow-sm">
     <div class="card">
-      <div class="card card-body">
-       <div class="card bg-dark text-white">
-         <label class="text-center  fw-bold" for="">enter the task<i id="icon_title" class="fa-solid fa-bars-progress"></i></label>
-        <div class="card bg-dark">
-            <input  class="bg-black text-white  p-2 my-2 task_input" type="text" name="" id="" placeholder="enter the task">
-        </div>
-        <button class="task_btn fw-bold text-white  btn btn-info mt-3">add task</button>
-       </div>
-
-      </div>
-    </div>
-  </div>
-
-  <h6 class=" mt-5 display-5  text-center text-white">task add</h6>
- 
-  <div class=" my_task container col-md-6">
-    <div class="card ">
-      <div class="card card-body">
-       <div class="alert alert-body ">
-        <h5 class="fw-bold text-center ">list tasks </h5>
-        <div class="card card-body bg-black text-white">
-
-    <div class=" no_task alert alert-danger n">
-      no taks yet 
-   
-                
-    </div>
-    <div class="all_tasks"></div>
-        </div>
-       </div>
-      </div>
-    </div>
-  </div>
-   -->
-
-  <!-- task=>2 -->
-
-  <div class="container .col-md-6 ">
-    
-    <div class="card bg-dark mt-5">
-      <h6 class="display-6 text-white fw-bold text-center">the task is html and css</h6>
-      <div class="card-body my-3">
-        <div class="container col-md-6">
-          <div class="card bg-black">
-            <div class="card card-body card_task2 ">
-                <label class="text-center mb-4 my-3 fw-bold text-white" for="">tasks global</label>
-                <input class="p-3 task_input  input-group form-control" type="text" name="" id="" placeholder="enter the task">
-                <button class="task_btn  btn btn-info mt-4 my-5 text-white">Add Task</button>
-            </div>
-          </div>
-        </div>
-
-
-      </div>
-    </div>
-
-    <div class="container col-md-6 mt-5 bg-dark">
-      <div class="card bg-danger">
-        <div class="card card-body bg-black">
-          <div class="card bg-dark">
-            <div class="card card-body bg-dark">
-              <h6 class="display-6 text-center card card-body bg-dark text-white">list tasks</h6>
-              <div class="card ">
-            <div class="all_tasks card-body bg-black text-white">
-            
-              <div class="task_no">no task yet</div>
-          
-            </div>
-                </div>
-              </div>
-            </div>
+      <div class="card card-body bg-dark">
+        <div class="card">
+          <div class="card card-body bg-black">
+            <label class="text-white pb-3 text-center fw-bold" for="">the task</label>
+            <input class="form-control card-group " type="text" placeholder="enter the task">
+          <button class="my_btn btn btn-info mt-4 btn-outline-dark fw-bold text-white ">add task </button>
           </div>
         </div>
       </div>
     </div>
+  </div>
+<div class="container">
+  
+
+<div class="col-md-12 mt-5">
+  <div class="card">
+    <div class="card card-body bg-black ">
+       <div class="card">
+        <div class="card card-body bg-dark ">
+            <div class="alert alert-danger">
+              <h3 class="col-md-6 col-lg-4 col-ms-3 no_card">no task yet </h3>
+            </div>
+        </div>
+
+       </div>
+    </div>
+  </div>
+</div>
+
+</div>
+</div> -->
+<div class="card card-body bg-dark text-white">
+  <div class="container my-4">
+  <h2 class="text-center card card-body bg-dark shadow w-50 m-auto ">cruds </h2>
+<div class="mb-2">
+  <label class="form-label" for="name_prduct">prduct name</label>
+  <input type="text" name="" id="name_prduct" class="bg-dark text-white  form-control">
+</div>
+<div class="mb-2">
+  <label class="form-label" for="same_prduct">id</label>
+  <input type="text" name="" id="same_prduct" class="bg-dark text-white form-control ">
+</div>
+<div class="mb-2">
+  <label class="form-label" for="iame_prduct">price</label>
+  <input type="text" name="" id="iame_prduct" class="bg-dark text-white form-control">
+</div>
+<div class="mb-2">
+  <label class="form-label" for="dame_prduct">descption</label>
+  <input type="text" name="" id="dame_prduct" class="bg-dark text-white form-control">
+</div>
+<button id="my_btn" class="btn btn-success  btn-outline-light text-center w-100 fw-bold  ">add product </button>
+
+
+</div>
+
+<div class="container w-100 text-center mt-5">
+<div class="card bg-black ">
+  <h3 class="mt-5 shadow my_heading  text-white card card-body bg-dark w-50 m-auto fw-bold">list prodects</h3>
+<div class="card card-body bg-black ">
+    <div class="card-body bg-dark text-white table-responsive w-100 ">
+    <table class="table-hover  text-center  w-100 col-md-6 table-hover table-active  ">
+  <thead >
+<tr class="mt-2 mb-2" >
+    <th>name</th>
+  <th>id</th>
+  <th>price</th>
+  <th>descption</th>
+<th class="fw-bold">updata</th>
+<th class="fw-bold">delete</th>
+</tr>
+  </thead>
+  <tbody id="display_pruducts">
+
+       
+  </tbody>
+</table>
 
   </div>
-
-
+</div>
+</div>
+</div>
+</div>
 
 
  
